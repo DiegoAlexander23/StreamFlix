@@ -1,0 +1,36 @@
+@relation PeliculasDataset
+
+@attribute categoria {Accion,Comedia,Drama,Terror,'Ciencia Ficcion',Romance,Suspenso,Animacion,Documental,Fantasia}
+@attribute pais {USA,MEX,PE}
+@attribute gusto {Si,No}
+
+@data
+Accion,MEX,Si
+Accion,PE,Si
+Accion,PE,Si
+Accion,USA,Si
+Accion,USA,Si
+Accion,USA,Si
+Accion,MEX,Si
+Accion,MEX,Si
+Accion,PE,Si
+Drama,MEX,No
+Drama,USA,No
+Drama,PE,No
+Drama,USA,No
+Drama,MEX,No
+Comedia,MEX,Si
+Terror,USA,Si
+'Ciencia Ficcion',USA,Si
+Comedia,USA,No
+Comedia,MEX,Si
+Suspenso,PE,No
+Suspenso,USA,Si
+Documental,PE,No
+Romance,USA,Si
+Comedia,USA,No
+Comedia,PE,Si
+Romance,USA,Si
+Romance,MEX,No
+Suspenso,MEX,Si
+Terror,PE,Si
